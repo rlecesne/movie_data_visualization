@@ -1,14 +1,14 @@
 # movie_data_visualization
 
-My contributions
+## My contributions
 
 I worked on this project as part of a team (April 2020). My parts:
 
-Built the initial scatterplot and centered its labels
-Added click interactions: color-coded dots, a button-click display, and a clapperboard click that freezes the movie details until clicked again
-Fixed a bug with the dots in the plot
-Merged team branches and applied changes from team meetings
-Added code comments and run-locally instructions to the README
+- Built the initial scatterplot and centered its labels
+- Added click interactions: color-coded dots, a button-click display, and a clapperboard click that freezes the movie details until clicked again
+- Fixed a bug with the dots in the plot
+- Merged team branches and applied changes from team meetings
+- Added code comments and run-locally instructions to the README
 
 Demo Video: https://www.youtube.com/watch?v=fTVGIuSnQ6U
 
