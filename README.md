@@ -2,7 +2,7 @@
 
 ## My contributions
 
-I worked on this project as part of a team (April 2020). My parts:
+I worked on this project as part of a team of 2 (April 2020). My parts:
 
 - Built the initial scatterplot and centered its labels
 - Added click interactions: color-coded dots, a button-click display, and a clapperboard click that freezes the movie details until clicked again
